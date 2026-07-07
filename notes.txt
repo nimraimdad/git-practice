@@ -1,0 +1,2 @@
+This is my first Git practice task.
+I am learning Git and GitHub.
